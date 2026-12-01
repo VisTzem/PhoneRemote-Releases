@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "releaseNotes": "新增原生 iOS App（支援 SideStore、Tailscale 內網連線、Share Extension、背面輕點捷徑與雙指隔空捏傳）與 Mac Apple Vision 手勢辨識核心；靈動島新增獨立「筆記」分頁、互動月曆、環境光感測與 Yr.no 天氣跳轉；強化多來源錄音（Mac 內建麥克風＋視窗獨立收音）、逐字稿時間軸修正、Dreamcore/Level 188 動態桌布與即時翻譯支援中文。",
-  "releaseUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.1.0",
-  "winDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/download/v1.1.0/PhoneRemote-Setup.exe",
-  "macDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.1.0"
+  "version": "1.0.7",
+  "releaseNotes": "版本 v1.0.7 更新：AI 語音筆記支援首頁儀表板與月曆、30 天垃圾桶、單純儲存不總結、AI 總結斷點續傳、原生音檔剪輯、批次資料夾歸檔與 Undo/Redo；靈動島新增首頁行事曆（AI 筆記 / 純日曆切換）、完整筆記捲動清單、側邊欄展開防閃爍優化、3D 檔案瀏覽視窗與 Google Drive 整合；同步 Windows 端全部功能並修復多項編譯問題。",
+  "releaseUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.7",
+  "winDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/download/v1.0.7/PhoneRemote-Setup.exe",
+  "macDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.7"
 }
