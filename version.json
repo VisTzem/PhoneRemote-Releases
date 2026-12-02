@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "releaseNotes": "版本 v1.0.7 更新：AI 語音筆記支援首頁儀表板與月曆、30 天垃圾桶、單純儲存不總結、AI 總結斷點續傳、原生音檔剪輯、批次資料夾歸檔與 Undo/Redo；靈動島新增首頁行事曆（AI 筆記 / 純日曆切換）、完整筆記捲動清單、側邊欄展開防閃爍優化、3D 檔案瀏覽視窗與 Google Drive 整合；同步 Windows 端全部功能並修復多項編譯問題。",
-  "releaseUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.7",
-  "winDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/download/v1.0.7/PhoneRemote-Setup.exe",
-  "macDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.7"
+  "version": "1.0.8",
+  "releaseNotes": "版本 v1.0.8 更新：Windows 靈動島全面對齊 Mac 體驗——重製連續輪廓高斯邊緣彈性扭曲與回彈物理、修復設定頁與行事曆重疊、修正視窗檢視器九宮格貼齊排列、同步底部空白區懸停換頁、補齊後室/池室/享樂層/夢核/L188 動態桌布、優化寵物推入凹陷與傳送光束特效，並修復 Windows AGY CLI (.cmd/.bat) 執行與登入逾時問題。",
+  "releaseUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.8",
+  "winDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/download/v1.0.8/PhoneRemote-Setup.exe",
+  "macDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.8"
 }
