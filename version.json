@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "releaseNotes": "版本 v1.0.9 更新：修復 Windows AGY CLI 登入流程（點擊「登入/切換」直接開啟真實終端機視窗並觸發瀏覽器 Google OAuth 授權），並新增 %LOCALAPPDATA%\\agy\\bin\\agy.exe 自動偵測路徑。",
-  "releaseUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.9",
-  "winDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/download/v1.0.9/PhoneRemote-Setup.exe",
-  "macDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.9"
+  "releaseUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.10",
+  "winDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/download/v1.0.10/PhoneRemote-Setup.exe",
+  "macDownloadUrl": "https://github.com/VisTzem/PhoneRemote-Releases/releases/tag/v1.0.10"
 }
